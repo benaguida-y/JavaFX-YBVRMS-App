@@ -1,0 +1,71 @@
+
+.form{
+    -fx-background-color: white;
+    -fx-border-width: 4px;
+    -fx-border-color: #101720;
+}
+
+.right-form{
+    /*-fx-background-color: white;*/
+    /*-fx-border-width: 4px;*/
+    -fx-border-color: #101720;
+}
+.left-form{
+    -fx-background-color: #101720;
+}
+
+.textfield{
+    -fx-background-color: linear-gradient(to bottom, #efefef, #eee); 
+    -fx-background-radius: 4px;
+    -fx-border-color: #000;
+    -fx-border-radius: 10px;
+    -fx-border-width: .5px;
+}
+.textfield:focused{
+    -fx-background-color: #fff;
+    -fx-border-color: linear-gradient(to bottom right, #444750, #696D72);
+    -fx-border-radius: 10px;
+    -fx-border-width: 1px;
+}
+
+.login-btn{
+    -fx-text-fill: white;
+    -fx-background-color: #101720;
+    -fx-cursor: hand;
+    -fx-background-radius: 10px;
+}
+.login-btn:hover{
+    -fx-text-fill: #101720;
+    -fx-background-color: white;
+    -fx-border-width: 2px;
+    -fx-border-color: #101720;
+    -fx-border-radius: 10px;
+}
+
+.exit-btn{
+    -fx-text-fill: #101720;
+    -fx-background-color: white;
+    -fx-cursor: hand;
+    -fx-background-radius: 10px;
+}
+.exit-btn:hover{
+    -fx-text-fill: white;
+    -fx-background-color: #101720;
+    -fx-border-width: 2px;
+    -fx-border-color: white;
+    -fx-border-radius: 10px;
+}
+
+.x-btn{
+    -fx-background-color: white;
+    /*-fx-border-color: black;*/
+    -fx-border-width: .5px;
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+    -fx-text-fill: #ff4242; 
+}
+.x-btn:hover{
+    -fx-cursor: hand;
+    -fx-background-color: #ff4242;
+    -fx-text-fill: white;
+}

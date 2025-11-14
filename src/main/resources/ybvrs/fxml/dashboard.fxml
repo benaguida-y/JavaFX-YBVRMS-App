@@ -1,0 +1,577 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.chart.BarChart?>
+<?import javafx.scene.chart.CategoryAxis?>
+<?import javafx.scene.chart.LineChart?>
+<?import javafx.scene.chart.NumberAxis?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+
+<StackPane maxHeight="658.0" maxWidth="-Infinity" prefHeight="658.0" prefWidth="1279.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ybvrs.dashboardController">
+   <children>
+      <AnchorPane fx:id="main_form" prefHeight="600.0" prefWidth="1100.0">
+         <children>
+            <BorderPane layoutX="16.0" layoutY="15.0" prefHeight="600.0" prefWidth="1100.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+               <left>
+                  <AnchorPane prefHeight="592.0" prefWidth="200.0" styleClass="shadow" stylesheets="@../css/dashboardDesign.css" BorderPane.alignment="CENTER">
+                     <children>
+                        <AnchorPane maxHeight="650.0" maxWidth="200.0" prefHeight="650.0" prefWidth="200.0" styleClass="nav-form" stylesheets="@../css/dashboardDesign.css">
+                           <children>
+                              <Label fx:id="user_role" layoutX="3.0" layoutY="4.0" text="Role" textFill="RED">
+                                 <font>
+                                    <Font name="Arial Black" size="8.0" />
+                                 </font>
+                                 <cursor>
+                                    <Cursor fx:constant="DEFAULT" />
+                                 </cursor>
+                              </Label>
+                              <ImageView fitHeight="100.0" fitWidth="100.0" layoutX="50.0" layoutY="84.0" pickOnBounds="true" preserveRatio="true">
+                                 <image>
+                                    <Image url="@../images/user_white.png" />
+                                 </image>
+                                 <cursor>
+                                    <Cursor fx:constant="DEFAULT" />
+                                 </cursor>
+                                 <effect>
+                                    <DropShadow />
+                                 </effect>
+                              </ImageView>
+                              <Label alignment="CENTER" layoutX="70.0" layoutY="188.0" prefHeight="20.0" prefWidth="60.0" text="Welcome," textFill="WHITE">
+                                 <font>
+                                    <Font name="System Italic" size="13.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="username" alignment="CENTER" layoutY="221.0" prefHeight="27.0" prefWidth="200.0" text="Full Name" textFill="WHITE">
+                                 <font>
+                                    <Font name="System Bold" size="14.0" />
+                                 </font>
+                              </Label>
+                              <Line endX="160.0" layoutX="20.0" layoutY="251.0" opacity="0.5" stroke="WHITE">
+                                 <effect>
+                                    <DropShadow />
+                                 </effect></Line>
+                              <Button fx:id="home_btn" alignment="CENTER" layoutY="320.0" mnemonicParsing="false" onAction="#switchForm" prefHeight="35.0" prefWidth="200.0" styleClass="nav-btn" stylesheets="@../css/dashboardDesign.css" text="HOME" textFill="WHITE">
+                                 <font>
+                                    <Font name="System Bold" size="14.0" />
+                                 </font>
+                                 <cursor>
+                                    <Cursor fx:constant="DEFAULT" />
+                                 </cursor>
+                              </Button>
+                              <Button fx:id="vehicles_btn" alignment="CENTER" layoutY="360.0" mnemonicParsing="false" onAction="#switchForm" prefHeight="35.0" prefWidth="200.0" styleClass="nav-btn" stylesheets="@../css/dashboardDesign.css" text="VEHICLES" textFill="WHITE">
+                                 <font>
+                                    <Font name="System Bold" size="14.0" />
+                                 </font>
+                                 <cursor>
+                                    <Cursor fx:constant="DEFAULT" />
+                                 </cursor>
+                              </Button>
+                              <Button fx:id="rents_btn" alignment="CENTER" layoutY="400.0" mnemonicParsing="false" onAction="#switchForm" prefHeight="35.0" prefWidth="200.0" styleClass="nav-btn" stylesheets="@../css/dashboardDesign.css" text="RENTS" textFill="WHITE">
+                                 <font>
+                                    <Font name="System Bold" size="14.0" />
+                                 </font>
+                                 <cursor>
+                                    <Cursor fx:constant="DEFAULT" />
+                                 </cursor>
+                              </Button>
+                              <Button fx:id="clients_btn" alignment="CENTER" layoutY="440.0" mnemonicParsing="false" onAction="#switchForm" prefHeight="35.0" prefWidth="200.0" styleClass="nav-btn" stylesheets="@../css/dashboardDesign.css" text="CLIENTS" textFill="WHITE">
+                                 <font>
+                                    <Font name="System Bold" size="14.0" />
+                                 </font>
+                                 <cursor>
+                                    <Cursor fx:constant="DEFAULT" />
+                                 </cursor>
+                              </Button>
+                              <Button fx:id="logoutBtn" layoutX="67.0" layoutY="580.0" mnemonicParsing="false" onAction="#logout" prefHeight="25.0" prefWidth="66.0" styleClass="logout-btn" stylesheets="@../css/dashboardDesign.css" text="Log out" textFill="WHITE">
+                                 <font>
+                                    <Font name="System Bold" size="10.0" />
+                                 </font>
+                                 <cursor>
+                                    <Cursor fx:constant="DEFAULT" />
+                                 </cursor>
+                              </Button>
+                              <Line endX="100.0" layoutX="50.0" layoutY="570.0" opacity="0.5" stroke="WHITE">
+                                 <effect>
+                                    <DropShadow />
+                                 </effect></Line>
+                              <Label alignment="CENTER" layoutY="632.0" opacity="0.5" prefHeight="14.0" prefWidth="200.0" text="YB Vehicle Rental Management System" textAlignment="CENTER" textFill="WHITE">
+                                 <font>
+                                    <Font name="System Italic" size="8.0" />
+                                 </font>
+                              </Label>
+                           </children>
+                        </AnchorPane>
+                     </children>
+                  </AnchorPane>
+               </left>
+               <top>
+                  <AnchorPane prefHeight="4.0" prefWidth="1100.0" styleClass="nav-form" stylesheets="@../css/dashboardDesign.css" BorderPane.alignment="CENTER" />
+               </top>
+               <bottom>
+                  <AnchorPane prefHeight="4.0" prefWidth="1100.0" styleClass="nav-form" stylesheets="@../css/dashboardDesign.css" BorderPane.alignment="CENTER" />
+               </bottom>
+               <right>
+                  <AnchorPane prefHeight="592.0" prefWidth="4.0" styleClass="nav-form" stylesheets="@../css/dashboardDesign.css" BorderPane.alignment="CENTER" />
+               </right>
+               <center>
+                  <AnchorPane prefHeight="200.0" prefWidth="200.0" BorderPane.alignment="CENTER">
+                     <children>
+                        <AnchorPane fx:id="home_form" layoutX="5.0" layoutY="5.0" prefHeight="650.0" prefWidth="1075.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="3.0" AnchorPane.topAnchor="0.0">
+                           <children>
+                              <AnchorPane layoutX="7.0" layoutY="6.0" prefHeight="144.0" prefWidth="1063.0" stylesheets="@../css/dashboardDesign.css">
+                                 <styleClass>
+                                    <String fx:value="shadow" />
+                                    <String fx:value="white-bg" />
+                                 </styleClass>
+                                 <children>
+                                    <AnchorPane layoutX="30.0" layoutY="7.0" prefHeight="130.0" prefWidth="300.0" styleClass="nav-form" stylesheets="@../css/dashboardDesign.css">
+                                       <children>
+                                          <ImageView fitHeight="66.0" fitWidth="100.0" layoutX="100.0" layoutY="10.0" pickOnBounds="true" preserveRatio="true">
+                                             <image>
+                                                <Image url="@../images/car.png" />
+                                             </image>
+                                          </ImageView>
+                                          <Label layoutX="10.0" layoutY="100.0" text="Available Vehicles : " textFill="WHITE">
+                                             <font>
+                                                <Font size="18.0" />
+                                             </font>
+                                          </Label>
+                                          <Label fx:id="home_availableVehicles" alignment="CENTER_RIGHT" layoutX="167.0" layoutY="100.0" prefHeight="27.0" prefWidth="123.0" text="0" textFill="WHITE">
+                                             <font>
+                                                <Font size="18.0" />
+                                             </font>
+                                          </Label>
+                                       </children>
+                                    </AnchorPane>
+                                    <AnchorPane layoutX="382.0" layoutY="7.0" prefHeight="130.0" prefWidth="300.0" styleClass="nav-form" stylesheets="@../css/dashboardDesign.css">
+                                       <children>
+                                          <ImageView fitHeight="66.0" fitWidth="100.0" layoutX="104.0" layoutY="10.0" pickOnBounds="true" preserveRatio="true">
+                                             <image>
+                                                <Image url="@../images/money.png" />
+                                             </image>
+                                          </ImageView>
+                                          <Label layoutX="10.0" layoutY="100.0" text="Total income (Dh) : " textFill="WHITE">
+                                             <font>
+                                                <Font size="18.0" />
+                                             </font>
+                                          </Label>
+                                          <Label fx:id="home_totalIncome" alignment="CENTER_RIGHT" layoutX="126.0" layoutY="100.0" prefHeight="27.0" prefWidth="164.0" text="0.0" textFill="WHITE">
+                                             <font>
+                                                <Font size="18.0" />
+                                             </font>
+                                          </Label>
+                                       </children>
+                                    </AnchorPane>
+                                    <AnchorPane layoutX="734.0" layoutY="7.0" prefHeight="130.0" prefWidth="300.0" styleClass="nav-form" stylesheets="@../css/dashboardDesign.css">
+                                       <children>
+                                          <ImageView fitHeight="66.0" fitWidth="100.0" layoutX="106.0" layoutY="10.0" pickOnBounds="true" preserveRatio="true">
+                                             <image>
+                                                <Image url="@../images/client.png" />
+                                             </image>
+                                          </ImageView>
+                                          <Label layoutX="10.0" layoutY="100.0" text="Total clients :" textFill="WHITE">
+                                             <font>
+                                                <Font size="18.0" />
+                                             </font>
+                                          </Label>
+                                          <Label fx:id="home_totalClients" alignment="CENTER_RIGHT" layoutX="122.0" layoutY="100.0" prefHeight="27.0" prefWidth="168.0" text="0" textFill="WHITE">
+                                             <font>
+                                                <Font size="18.0" />
+                                             </font>
+                                          </Label>
+                                       </children>
+                                    </AnchorPane>
+                                 </children>
+                              </AnchorPane>
+                              <AnchorPane layoutX="7.0" layoutY="162.0" prefHeight="481.0" prefWidth="581.0" stylesheets="@../css/dashboardDesign.css">
+                                 <styleClass>
+                                    <String fx:value="shadow" />
+                                    <String fx:value="white-bg" />
+                                 </styleClass>
+                                 <children>
+                                    <BarChart fx:id="home_incomeChart" layoutX="7.0" layoutY="5.0" prefHeight="469.0" prefWidth="574.0" title="Income Data Chart" AnchorPane.bottomAnchor="7.0" AnchorPane.leftAnchor="6.0" AnchorPane.rightAnchor="5.0" AnchorPane.topAnchor="5.0">
+                                      <xAxis>
+                                        <CategoryAxis side="BOTTOM" />
+                                      </xAxis>
+                                      <yAxis>
+                                        <NumberAxis side="LEFT" />
+                                      </yAxis>
+                                    </BarChart>
+                                 </children>
+                              </AnchorPane>
+                              <AnchorPane layoutX="599.0" layoutY="162.0" prefHeight="481.0" prefWidth="470.0" stylesheets="@../css/dashboardDesign.css">
+                                 <styleClass>
+                                    <String fx:value="shadow" />
+                                    <String fx:value="white-bg" />
+                                 </styleClass>
+                                 <children>
+                                    <LineChart fx:id="home_clientChart" layoutX="5.0" layoutY="4.0" prefHeight="470.0" prefWidth="459.0" title="Clients Data Chart" AnchorPane.bottomAnchor="7.0" AnchorPane.leftAnchor="5.0" AnchorPane.rightAnchor="6.0" AnchorPane.topAnchor="4.0">
+                                      <xAxis>
+                                        <CategoryAxis side="BOTTOM" />
+                                      </xAxis>
+                                      <yAxis>
+                                        <NumberAxis prefWidth="23.0" side="LEFT" />
+                                      </yAxis>
+                                    </LineChart>
+                                 </children>
+                              </AnchorPane>
+                           </children>
+                        </AnchorPane>
+                        <AnchorPane fx:id="vehicles_form" layoutX="-19.0" layoutY="-19.0" prefHeight="650.0" prefWidth="1075.0" visible="false" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                           <children>
+                              <AnchorPane layoutX="7.0" layoutY="6.0" prefHeight="206.0" prefWidth="1063.0" stylesheets="@../css/dashboardDesign.css">
+                                 <styleClass>
+                                    <String fx:value="shadow" />
+                                    <String fx:value="white-bg" />
+                                 </styleClass>
+                                 <children>
+                                    <AnchorPane layoutX="29.0" layoutY="18.0" prefHeight="170.0" prefWidth="248.0" stylesheets="@../css/dashboardDesign.css">
+                                       <children>
+                                          <Button fx:id="vehicles_addBtn" layoutY="147.0" mnemonicParsing="false" onAction="#vehiclesImportImage" prefHeight="22.0" prefWidth="248.0" styleClass="import-btn" stylesheets="@../css/dashboardDesign.css" text="Import">
+                                             <font>
+                                                <Font size="10.0" />
+                                             </font>
+                                          </Button>
+                                          <ImageView fx:id="vehicles_imageView" fitHeight="148.0" fitWidth="248.0" pickOnBounds="true" preserveRatio="true" />
+                                       </children>
+                                       <styleClass>
+                                          <String fx:value="shadow" />
+                                          <String fx:value="white-bg" />
+                                       </styleClass>
+                                    </AnchorPane>
+                                    <Line endY="150.0" layoutX="309.0" layoutY="43.0" startY="-30.0">
+                                       <effect>
+                                          <DropShadow />
+                                       </effect>
+                                    </Line>
+                                    <Label layoutX="329.0" layoutY="14.0" stylesheets="@../css/dashboardDesign.css" text="Brand">
+                                       <font>
+                                          <Font size="18.0" />
+                                       </font>
+                                    </Label>
+                                    <TextField fx:id="vehicles_brand" layoutX="403.0" layoutY="14.0" prefHeight="10.0" prefWidth="150.0" promptText="Ex : Toyota" styleClass="textfield" stylesheets="@../css/dashboardDesign.css">
+                                       <font>
+                                          <Font size="13.0" />
+                                       </font>
+                                    </TextField>
+                                    <Label layoutX="329.0" layoutY="64.0" text="Model">
+                                       <font>
+                                          <Font size="18.0" />
+                                       </font>
+                                    </Label>
+                                    <TextField fx:id="vehicles_model" layoutX="403.0" layoutY="64.0" prefHeight="10.0" prefWidth="150.0" promptText="Ex : Yaris" styleClass="textfield" stylesheets="@../css/dashboardDesign.css">
+                                       <font>
+                                          <Font size="13.0" />
+                                       </font>
+                                    </TextField>
+                                    <Label layoutX="329.0" layoutY="114.0" text="Year">
+                                       <font>
+                                          <Font size="18.0" />
+                                       </font>
+                                    </Label>
+                                    <TextField fx:id="vehicles_year" layoutX="403.0" layoutY="114.0" prefHeight="10.0" prefWidth="150.0" promptText="Ex : 2020" styleClass="textfield" stylesheets="@../css/dashboardDesign.css">
+                                       <font>
+                                          <Font size="13.0" />
+                                       </font>
+                                    </TextField>
+                                    <Label layoutX="329.0" layoutY="164.0" text="License Plate">
+                                       <font>
+                                          <Font size="18.0" />
+                                       </font>
+                                    </Label>
+                                    <TextField fx:id="vehicles_licensePlate" layoutX="443.0" layoutY="164.0" prefHeight="27.0" prefWidth="110.0" promptText="Ex : XXXXX-د-XX" styleClass="textfield" stylesheets="@../css/dashboardDesign.css">
+                                       <font>
+                                          <Font size="13.0" />
+                                       </font>
+                                    </TextField>
+                                    <Label disable="true" layoutX="586.0" layoutY="14.0" text="Type">
+                                       <font>
+                                          <Font size="18.0" />
+                                       </font>
+                                    </Label>
+                                    <ComboBox fx:id="vehicles_type" disable="true" layoutX="645.0" layoutY="14.0" prefHeight="18.0" prefWidth="150.0" promptText="Choose..." styleClass="textfield" stylesheets="@../css/dashboardDesign.css" visibleRowCount="2" />
+                                    <Label layoutX="586.0" layoutY="64.0" text="Status">
+                                       <font>
+                                          <Font size="18.0" />
+                                       </font>
+                                    </Label>
+                                    <ComboBox fx:id="vehicles_status" layoutX="645.0" layoutY="64.0" onAction="#vehicleStatusList" prefHeight="18.0" prefWidth="150.0" promptText="Choose..." styleClass="textfield" stylesheets="@../css/dashboardDesign.css" visibleRowCount="3" />
+                                    <Label layoutX="586.0" layoutY="114.0" text="Insurance">
+                                       <font>
+                                          <Font size="18.0" />
+                                       </font>
+                                    </Label>
+                                    <ComboBox fx:id="vehicles_insurance" layoutX="674.0" layoutY="114.0" onAction="#vehicleInsuranceList" prefHeight="21.0" prefWidth="121.0" promptText="Choose..." styleClass="textfield" stylesheets="@../css/dashboardDesign.css" visibleRowCount="4" />
+                                    <Label layoutX="586.0" layoutY="164.0" text="Price (Dh)">
+                                       <font>
+                                          <Font size="18.0" />
+                                       </font>
+                                    </Label>
+                                    <TextField fx:id="vehicles_price" layoutX="685.0" layoutY="164.0" prefHeight="27.0" prefWidth="110.0" promptText="Ex : 500.00 " styleClass="textfield" stylesheets="@../css/dashboardDesign.css">
+                                       <font>
+                                          <Font size="13.0" />
+                                       </font>
+                                    </TextField>
+                                    <Line endY="150.0" layoutX="816.0" layoutY="42.0" startY="-30.0">
+                                       <effect>
+                                          <DropShadow />
+                                       </effect>
+                                    </Line>
+                                    <Button fx:id="vehicles_deleteBtn" layoutX="950.0" layoutY="165.0" mnemonicParsing="false" onAction="#vehicleDelete" prefHeight="22.0" prefWidth="100.0" styleClass="delete-btn" stylesheets="@../css/dashboardDesign.css" text="Delete">
+                                       <font>
+                                          <Font name="System Bold" size="12.0" />
+                                       </font>
+                                    </Button>
+                                    <Button fx:id="vehicles_updateBtn" layoutX="950.0" layoutY="125.0" mnemonicParsing="false" onAction="#vehicleUpdate" prefHeight="22.0" prefWidth="100.0" styleClass="update-btn" stylesheets="@../css/dashboardDesign.css" text="Update">
+                                       <font>
+                                          <Font name="System Bold" size="12.0" />
+                                       </font>
+                                    </Button>
+                                    <Button fx:id="vehicles_clearBtn" layoutX="836.0" layoutY="165.0" mnemonicParsing="false" onAction="#vehicleClear" prefHeight="22.0" prefWidth="100.0" styleClass="clear-btn" stylesheets="@../css/dashboardDesign.css" text="Clear">
+                                       <font>
+                                          <Font name="System Bold" size="12.0" />
+                                       </font>
+                                    </Button>
+                                    <Button fx:id="vehicles_addBtn" layoutX="836.0" layoutY="126.0" mnemonicParsing="false" onAction="#vehicleAdd" prefHeight="22.0" prefWidth="100.0" styleClass="add-btn" stylesheets="@../css/dashboardDesign.css" text="Add">
+                                       <font>
+                                          <Font name="System Bold" size="12.0" />
+                                       </font>
+                                    </Button>
+                                 </children>
+                              </AnchorPane>
+                              <AnchorPane layoutX="8.0" layoutY="221.0" prefHeight="424.0" prefWidth="1063.0" stylesheets="@../css/dashboardDesign.css">
+                                 <styleClass>
+                                    <String fx:value="shadow" />
+                                    <String fx:value="white-bg" />
+                                 </styleClass>
+                                 <children>
+                                    <TableView fx:id="vehicles_tableView" layoutX="5.0" layoutY="49.0" onMouseClicked="#vehiclesSelect" prefHeight="368.0" prefWidth="1048.0" stylesheets="@../css/dashboardDesign.css" AnchorPane.bottomAnchor="7.0" AnchorPane.leftAnchor="5.0" AnchorPane.rightAnchor="5.0" AnchorPane.topAnchor="49.0">
+                                      <columns>
+                                        <TableColumn fx:id="vehicles_col_vehicleId" prefWidth="87.66665649414062" style="-fx-border-width: 0px;" text="Vehicle ID" />
+                                        <TableColumn fx:id="vehicles_col_licensePlate" prefWidth="104.33334350585938" style="-fx-border-width: 0px;" text="License Plate" />
+                                          <TableColumn fx:id="vehicles_col_brand" prefWidth="127.66665649414062" style="-fx-border-width: 0px;" text="Brand" />
+                                          <TableColumn fx:id="vehicles_col_model" prefWidth="131.6666259765625" style="-fx-border-width: 0px;" text="Model" />
+                                          <TableColumn fx:id="vehicles_col_year" prefWidth="101.0" style="-fx-border-width: 0px;" text="Year" />
+                                          <TableColumn fx:id="vehicles_col_type" prefWidth="110.0" style="-fx-border-width: 0px;" text="Type" />
+                                          <TableColumn fx:id="vehicles_col_insurance" prefWidth="192.0" style="-fx-border-width: 0px;" text="Insurance" />
+                                          <TableColumn fx:id="vehicles_col_price" prefWidth="99.0" style="-fx-border-width: 0px;" text="Price (Dh)" />
+                                          <TableColumn fx:id="vehicles_col_status" prefWidth="96.0" style="-fx-border-width: 0px;" text="Status" />
+                                      </columns>
+                                    </TableView>
+                                    <TextField fx:id="vehicles_search" layoutX="6.0" layoutY="14.0" onKeyTyped="#vehiclesSearch" prefHeight="25.0" prefWidth="193.0" promptText="Search..." styleClass="textfield" stylesheets="@../css/dashboardDesign.css">
+                                       <font>
+                                          <Font size="13.0" />
+                                       </font>
+                                    </TextField>
+                                 </children>
+                              </AnchorPane>
+                           </children>
+                        </AnchorPane>
+                        <AnchorPane fx:id="rents_form" layoutX="14.0" layoutY="23.0" prefHeight="650.0" prefWidth="1075.0" visible="false" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                           <children>
+                              <AnchorPane layoutX="7.0" layoutY="6.0" prefHeight="206.0" prefWidth="1063.0" stylesheets="@../css/dashboardDesign.css">
+                                 <styleClass>
+                                    <String fx:value="shadow" />
+                                    <String fx:value="white-bg" />
+                                 </styleClass>
+                                 <children>
+                                    <Label layoutX="523.0" layoutY="170.0" stylesheets="@../css/dashboardDesign.css" text="Date Returned">
+                                       <font>
+                                          <Font size="18.0" />
+                                       </font>
+                                    </Label>
+                                    <DatePicker fx:id="rents_dateReturn" layoutX="649.0" layoutY="170.0" onAction="#rentDisplayTotal" prefHeight="27.0" prefWidth="108.0" promptText="End" stylesheets="@../css/dashboardDesign.css" />
+                                    <Label layoutX="230.0" layoutY="10.0" stylesheets="@../css/dashboardDesign.css" text="Full Name">
+                                       <font>
+                                          <Font size="18.0" />
+                                       </font>
+                                    </Label>
+                                    <TextField fx:id="rents_fullName" layoutX="328.0" layoutY="10.0" prefHeight="10.0" prefWidth="150.0" promptText="Ex : Youness Benaguida" styleClass="textfield" stylesheets="@../css/dashboardDesign.css">
+                                       <font>
+                                          <Font size="13.0" />
+                                       </font>
+                                    </TextField>
+                                    <Label layoutX="230.0" layoutY="50.0" stylesheets="@../css/dashboardDesign.css" text="CIN">
+                                       <font>
+                                          <Font size="18.0" />
+                                       </font>
+                                    </Label>
+                                    <TextField fx:id="rents_cin" layoutX="327.0" layoutY="50.0" prefHeight="10.0" prefWidth="150.0" promptText="Ex : XXXXXXX" styleClass="textfield" stylesheets="@../css/dashboardDesign.css">
+                                       <font>
+                                          <Font size="13.0" />
+                                       </font>
+                                    </TextField>
+                                    <Label layoutX="230.0" layoutY="90.0" stylesheets="@../css/dashboardDesign.css" text="Driver License">
+                                       <font>
+                                          <Font size="18.0" />
+                                       </font>
+                                    </Label>
+                                    <TextField fx:id="rents_driverLicense" layoutX="349.0" layoutY="90.0" prefHeight="27.0" prefWidth="128.0" promptText="Ex : XXXXXXX" styleClass="textfield" stylesheets="@../css/dashboardDesign.css">
+                                       <font>
+                                          <Font size="13.0" />
+                                       </font>
+                                    </TextField>
+                                    <Label layoutX="230.0" layoutY="170.0" stylesheets="@../css/dashboardDesign.css" text="Date Rented">
+                                       <font>
+                                          <Font size="18.0" />
+                                       </font>
+                                    </Label>
+                                    <DatePicker fx:id="rents_dateRented" layoutX="368.0" layoutY="170.0" prefHeight="27.0" prefWidth="108.0" promptText="Start" stylesheets="@../css/dashboardDesign.css" />
+                                    <Label layoutX="230.0" layoutY="130.0" stylesheets="@../css/dashboardDesign.css" text="Phone">
+                                       <font>
+                                          <Font size="18.0" />
+                                       </font>
+                                    </Label>
+                                    <TextField fx:id="rents_phone" layoutX="327.0" layoutY="130.0" prefHeight="27.0" prefWidth="150.0" promptText="Ex : 0#########" styleClass="textfield" stylesheets="@../css/dashboardDesign.css">
+                                       <font>
+                                          <Font size="13.0" />
+                                       </font>
+                                    </TextField>
+                                    <Button fx:id="rentsBtn" layoutX="951.0" layoutY="170.0" mnemonicParsing="false" onAction="#rentPay" prefHeight="22.0" prefWidth="100.0" styleClass="add-btn" stylesheets="@../css/dashboardDesign.css" text="Rent">
+                                       <font>
+                                          <Font name="System Bold" size="12.0" />
+                                       </font>
+                                    </Button>
+                                    <Label layoutX="25.0" layoutY="10.0" stylesheets="@../css/dashboardDesign.css" text="Fill in all information : ">
+                                       <font>
+                                          <Font size="18.0" />
+                                       </font>
+                                    </Label>
+                                    <Line endY="150.0" layoutX="189.0" layoutY="-113.0" startX="-163.33334350585938" startY="150.0">
+                                       <effect>
+                                          <DropShadow />
+                                       </effect>
+                                    </Line>
+                                    <Label layoutX="826.0" layoutY="10.0" stylesheets="@../css/dashboardDesign.css" text="Total (Dh) : ">
+                                       <font>
+                                          <Font name="System Italic" size="18.0" />
+                                       </font>
+                                    </Label>
+                                    <Label fx:id="rents_total" layoutX="920.0" layoutY="10.0" prefHeight="27.0" prefWidth="136.0" stylesheets="@../css/dashboardDesign.css" text="0.00">
+                                       <font>
+                                          <Font name="System Italic" size="18.0" />
+                                       </font>
+                                    </Label>
+                                    <Label layoutX="826.0" layoutY="50.0" stylesheets="@../css/dashboardDesign.css" text="Amount">
+                                       <font>
+                                          <Font name="System Italic" size="18.0" />
+                                       </font>
+                                    </Label>
+                                    <TextField fx:id="rents_amount" layoutX="898.0" layoutY="50.0" onAction="#rentAmount" prefHeight="10.0" prefWidth="150.0" promptText="Ex : 500.00" styleClass="textfield" stylesheets="@../css/dashboardDesign.css">
+                                       <font>
+                                          <Font size="13.0" />
+                                       </font>
+                                    </TextField>
+                                    <Label layoutX="819.0" layoutY="90.0" stylesheets="@../css/dashboardDesign.css" text=" Balance (Dh) : ">
+                                       <font>
+                                          <Font name="System Italic" size="18.0" />
+                                       </font>
+                                    </Label>
+                                    <Label fx:id="rents_balance" layoutX="943.0" layoutY="90.0" prefHeight="27.0" prefWidth="113.0" stylesheets="@../css/dashboardDesign.css" text="0.00">
+                                       <font>
+                                          <Font name="System Italic" size="18.0" />
+                                       </font>
+                                    </Label>
+                                    <Label layoutX="530.0" layoutY="10.0" stylesheets="@../css/dashboardDesign.css" text="Brand">
+                                       <font>
+                                          <Font size="18.0" />
+                                       </font>
+                                    </Label>
+                                    <Label layoutX="530.0" layoutY="50.0" stylesheets="@../css/dashboardDesign.css" text="Model">
+                                       <font>
+                                          <Font size="18.0" />
+                                       </font>
+                                    </Label>
+                                    <Label layoutX="530.0" layoutY="90.0" stylesheets="@../css/dashboardDesign.css" text="License Plate">
+                                       <font>
+                                          <Font size="18.0" />
+                                       </font>
+                                    </Label>
+                                    <ComboBox fx:id="rents_brand" layoutX="609.0" layoutY="10.0" onAction="#rentVehicleBrand" prefHeight="18.0" prefWidth="150.0" promptText="Choose..." styleClass="textfield" stylesheets="@../css/dashboardDesign.css" visibleRowCount="2" />
+                                    <ComboBox fx:id="rents_licensePlate" layoutX="639.0" layoutY="90.0" onAction="#rentVehicleLicensePlate" prefHeight="21.0" prefWidth="120.0" promptText="Choose..." styleClass="textfield" stylesheets="@../css/dashboardDesign.css" visibleRowCount="2" />
+                                    <ComboBox fx:id="rents_model" layoutX="609.0" layoutY="50.0" onAction="#rentVehicleModel" prefHeight="18.0" prefWidth="150.0" promptText="Choose..." styleClass="textfield" stylesheets="@../css/dashboardDesign.css" visibleRowCount="2" />
+                                 </children>
+                              </AnchorPane>
+                              <AnchorPane layoutX="8.0" layoutY="221.0" prefHeight="424.0" prefWidth="1063.0" stylesheets="@../css/dashboardDesign.css">
+                                 <styleClass>
+                                    <String fx:value="shadow" />
+                                    <String fx:value="white-bg" />
+                                 </styleClass>
+                                 <children>
+                                    <Label layoutX="6.0" layoutY="18.0" stylesheets="@../css/dashboardDesign.css" text="Available Vehicles : ">
+                                       <font>
+                                          <Font size="18.0" />
+                                       </font>
+                                    </Label>
+                                    <TableView fx:id="rents_tableView" layoutX="5.0" layoutY="49.0" prefHeight="368.0" prefWidth="1053.0" stylesheets="@../css/dashboardDesign.css">
+                                       <columns>
+                                          <TableColumn fx:id="rents_col_vehicleId" prefWidth="87.66665649414062" style="-fx-border-width: 0px;" text="Vehicle ID" />
+                                          <TableColumn fx:id="rents_col_licensePlate" prefWidth="104.33334350585938" style="-fx-border-width: 0px;" text="License Plate" />
+                                          <TableColumn fx:id="rents_col_brand" prefWidth="127.66665649414062" style="-fx-border-width: 0px;" text="Brand" />
+                                          <TableColumn fx:id="rents_col_model" prefWidth="131.6666259765625" style="-fx-border-width: 0px;" text="Model" />
+                                          <TableColumn fx:id="rents_col_year" prefWidth="101.0" style="-fx-border-width: 0px;" text="Year" />
+                                          <TableColumn fx:id="rents_col_type" prefWidth="105.33331298828125" style="-fx-border-width: 0px;" text="Type" />
+                                          <TableColumn fx:id="rents_col_insurance" prefWidth="199.0" style="-fx-border-width: 0px;" text="Insurance" />
+                                          <TableColumn fx:id="rents_col_price" prefWidth="100.333251953125" style="-fx-border-width: 0px;" text="Price (Dh)" />
+                                          <TableColumn fx:id="rents_col_status" prefWidth="92.0" style="-fx-border-width: 0px;" text="Status" />
+                                       </columns>
+                                    </TableView>
+                                 </children>
+                              </AnchorPane>
+                           </children>
+                        </AnchorPane>
+                        <AnchorPane fx:id="clients_form" prefHeight="650.0" prefWidth="1075.0" visible="false">
+                           <children>
+                              <AnchorPane layoutX="8.0" layoutY="221.0" prefHeight="424.0" prefWidth="1063.0" stylesheets="@../css/dashboardDesign.css">
+                                 <styleClass>
+                                    <String fx:value="shadow" />
+                                    <String fx:value="white-bg" />
+                                 </styleClass>
+                                 <children>
+                                    <Label layoutX="6.0" layoutY="18.0" stylesheets="@../css/dashboardDesign.css" text="Clients History :">
+                                       <font>
+                                          <Font size="18.0" />
+                                       </font>
+                                    </Label>
+                                    <TableView fx:id="clients_tableView" layoutX="5.0" layoutY="49.0" prefHeight="368.0" prefWidth="1053.0" stylesheets="@../css/dashboardDesign.css">
+                                       <columns>
+                                          <TableColumn fx:id="clients_col_clientId" prefWidth="51.0" style="-fx-border-width: 0px;" text="Client ID" />
+                                          <TableColumn fx:id="clients_col_fullName" prefWidth="140.66656494140625" style="-fx-border-width: 0px;" text="Full Name" />
+                                          <TableColumn fx:id="clients_col_cin" prefWidth="100.0" style="-fx-border-width: 0px;" text="CIN" />
+                                          <TableColumn fx:id="clients_col_driversLicense" prefWidth="100.0" style="-fx-border-width: 0px;" text="Driver License" />
+                                          <TableColumn fx:id="clients_col_phone" prefWidth="100.0" style="-fx-border-width: 0px;" text="Phone" />
+                                          <TableColumn fx:id="clients_col_licensePlate" prefWidth="100.0" style="-fx-border-width: 0px;" text="License Plate" />
+                                          <TableColumn fx:id="clients_col_brand" prefWidth="110.0" style="-fx-border-width: 0px;" text="Brand" />
+                                          <TableColumn fx:id="clients_col_model" prefWidth="110.0" style="-fx-border-width: 0px;" text="Model" />
+                                          <TableColumn fx:id="clients_col_price" prefWidth="100.0" style="-fx-border-width: 0px;" text="Price (Dh)" />
+                                          <TableColumn fx:id="clients_col_dateRented" prefWidth="70.0" style="-fx-border-width: 0px;" text="Rented" />
+                                          <TableColumn fx:id="clients_col_dateReturn" prefWidth="70.0" style="-fx-border-width: 0px;" text="Returned" />
+                                       </columns>
+                                    </TableView>
+                                 </children>
+                              </AnchorPane>
+                           </children>
+                        </AnchorPane>
+                     </children>
+                  </AnchorPane>
+               </center>
+            </BorderPane>
+         </children>
+      </AnchorPane>
+   </children>
+</StackPane>

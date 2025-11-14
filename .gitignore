@@ -1,0 +1,19 @@
+Ignore build output
+
+/build/ /dist/ /out/
+
+Ignore NetBeans private files
+
+nbproject/private/
+
+Ignore JARs produced by build
+
+*.jar
+
+Ignore OS files
+
+.DS_Store Thumbs.db
+
+Ignore logs
+
+*.log
